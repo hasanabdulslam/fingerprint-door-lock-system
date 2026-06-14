@@ -1,0 +1,17 @@
+Create GitHub repository:
+fingerprint-door-lock-system
+
+Then run:
+
+cd ~/Downloads
+unzip fingerprint-door-lock-system-github-ready.zip
+cd fingerprint-door-lock-system-github-ready
+rm -rf .git
+
+git init
+git add .
+git commit -m "Initial commit - Fingerprint Door Lock Security System"
+git branch -M main
+git remote add origin https://github.com/hasanabdulslam/fingerprint-door-lock-system.git
+printf "host=github.com\nprotocol=https\n\n" | git credential-osxkeychain erase
+git push -u origin main
